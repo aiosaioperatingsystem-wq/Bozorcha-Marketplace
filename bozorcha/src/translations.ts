@@ -1,0 +1,376 @@
+export type LanguageType = 'uz' | 'ru' | 'en';
+
+export const TRANSLATIONS: Record<LanguageType, Record<string, string>> = {
+  uz: {
+    // Navigation / Tabs
+    "nav.home": "Asosiy",
+    "nav.catalog": "Katalog",
+    "nav.favorites": "Sevimlilar",
+    "nav.cart": "Savatcha",
+    "nav.settings": "Sozlamalar",
+    "nav.systemMode": "Tizim rejimi:",
+    "nav.adminCtrl": "Ma'muriy boshqaruv (Admin)",
+    "nav.clientPg": "Foydalanuvchi sahifasi",
+    "nav.adminDesc": "Mahsulotlar katalogini o'zgartiring va u Xaridorlar uchun bir lahzada yangilanadi.",
+    "nav.adminTitle": "Bozorcha Ma'muriyat Tizimi",
+    
+    // Hero Slide 1 (Updated as requested: featuring young man/boys)
+    "hero.badge1": "Yangi Erkaklar To'plami",
+    "hero.title1": "Zamonaviy Janoblar va Bolalar Kiyimlari",
+    "hero.subtitle1": "Eksklyuziv erkaklar uslubi va bolalar qulay poyabzallariga 30% gacha kutilmagan chegirmalar!",
+    "hero.tagline1": "Maftunkor uslub va mustahkam sifat uyg'unligi.",
+    "hero.btn": "Xaridni Boshlash",
+
+    // Hero Slide 2
+    "hero.badge2": "Texno Yangiliklar",
+    "hero.title2": "Premium Smartfonlar va Gadjetlar",
+    "hero.subtitle2": "Eng so‘nggi rusumdagi flagman va aqlli soatlar kafolatlangan doimiy tejamkor narxlarda.",
+    "hero.tagline2": "Texnologiya orqali kelajakni hozir his eting.",
+
+    // Hero Slide 3
+    "hero.badge3": "Uy Va Shinamlik",
+    "hero.title3": "Sizning Shinam Uyingiz Uchun",
+    "hero.subtitle3": "Xonadoningizga iliqlik bering. Sifatli kofe mashinalari va zamonaviy ergonomik jihozlar.",
+    "hero.tagline3": "Har bir burchakda iliqlik hissi mujassam.",
+
+    // Client Home page
+    "home.categoryShop": "Turkum bo'yicha xarid",
+    "home.viewAll": "Barchasi",
+    "home.recommended": "Tavsiya etilgan mahsulotlar",
+    "home.bestSeller": "Xit Savdo",
+    "home.showcase": "Yangi takliflar",
+    "home.featured": "Tavsiya",
+    "home.sold": "sotilgan",
+    "home.priceLabel": "Narxi:",
+    "home.addToCart": "Savatchaga",
+    "home.addedToCart": "Qo'shildi",
+
+    // Product Detail
+    "detail.specs": "Xususiyatlari",
+    "detail.rating": "Reyting",
+    "detail.category": "Turkum",
+    "detail.stock": "Omborda",
+    "detail.inStock": "Sotuvda bor",
+    "detail.outOfStock": "Tugagan",
+    "detail.description": "Tavsifi",
+    "detail.buyImmediate": "Hozir xarid qilish",
+
+    // Client Settings
+    "settings.profileTitle": "Foydalanuvchi Profili",
+    "settings.fullName": "To'liq ism",
+    "settings.phoneNumber": "Telefon raqami",
+    "settings.shippingAddress": "Yetkazib berish manzili",
+    "settings.balance": "Virtual hisob balansi",
+    "settings.save": "Ma'lumotlarni saqlash",
+    "settings.darkMode": "Tungi rejim",
+    "settings.selectLanguage": "Tizim tilini tanlang",
+    "settings.devMode": "Dasturchi sozlamalari",
+    "settings.adminConsole": "Admin boshqaruv paneliga o'tish",
+    "settings.adminDesc": "Faqat tizim boshqaruvchilari uchun mo'ljallangan maxsus bo'lim.",
+    "settings.savedSuccess": "Ma'lumotlar muvaffaqiyatli saqlandi!",
+
+    // Catalog page
+    "catalog.title": "Mahsulotlar katalogi",
+    "catalog.searchPlaceholder": "Mahsulotlarni qidirish...",
+    "catalog.all": "Barcha toifalar",
+    "catalog.sort": "Saralash",
+    "catalog.sortPopular": "Ommaboplar",
+    "catalog.sortPriceAsc": "Arzonlari oldin",
+    "catalog.sortPriceDesc": "Qimmatlari oldin",
+    "catalog.sortRating": "Yuqori baholanganlar",
+    "catalog.noResults": "Hech qanday mahsulot topilmadi.",
+    "catalog.tryAgain": "Boshqa qidiruv so'zlarini sinab ko'ring.",
+
+    // Favorites page
+    "fav.title": "Sevimlilar ro'yxati",
+    "fav.empty": "Sevimlilar hozircha bo'sh",
+    "fav.emptyDesc": "O'zingizga yoqqan mahsulotlarni sevimlilar ro'yxatiga qo'shing va ularni bu erda osongina toping.",
+    "fav.backHome": "Xaridlarga qaytish",
+
+    // Cart page
+    "cart.title": "Xarid savatchasi",
+    "cart.empty": "Savatchangiz bo'sh",
+    "cart.emptyDesc": "Katalogga o'ting va o'zingizga yoqqan mahsulotlarni qo'shing.",
+    "cart.total": "Umumiy summa",
+    "cart.checkout": "Buyurtmani rasmiylashtirish",
+    "cart.orderForm": "Yetkazib berish va to'lov ma'lumotlari",
+    "cart.deliveryAddress": "Manzil",
+    "cart.paymentMethod": "To'lov usuli",
+    "cart.cash": "Naqd pul orqali",
+    "cart.payme": "Payme / Click",
+    "cart.cancel": "Bekor qilish",
+    "cart.confirmOrder": "Buyurtmani tasdiqlash",
+    "cart.success": "Buyurtmangiz muvaffaqiyatli qabul qilindi!",
+    "cart.successDesc": "Tez orada operatorlarimiz siz bilan bog'lanishadi.",
+
+    // Admin Panel
+    "admin.products": "Mahsulotlar",
+    "admin.orders": "Buyurtmalar",
+    "admin.addProduct": "Yangi mahsulot qo'shish",
+    "admin.editProduct": "Mahsulotni tahrirlash",
+    "admin.prodName": "Mahsulot nomi",
+    "admin.prodCategory": "Turkumi",
+    "admin.prodPrice": "Summasi (so'm)",
+    "admin.prodImage": "Rasm URL manzili",
+    "admin.prodDesc": "Tavsifi",
+    "admin.prodFeatured": "Tavsiya etilgan mahsulot",
+    "admin.save": "Saqlash",
+    "admin.delete": "O'chirish",
+    "admin.orderId": "Buyurtma",
+    "admin.total": "Kurs summasi",
+    "admin.status": "Holati",
+    "admin.update": "Yangilash",
+    "admin.orderPending": "Kutilmoqda",
+    "admin.orderAccepted": "Qabul qilindi",
+    "admin.orderShipped": "Yo'lda",
+    "admin.orderCompleted": "Yakunlandi"
+  },
+  ru: {
+    // Navigation / Tabs
+    "nav.home": "Главная",
+    "nav.catalog": "Каталог",
+    "nav.favorites": "Избранное",
+    "nav.cart": "Корзина",
+    "nav.settings": "Настройки",
+    "nav.systemMode": "Режим системы:",
+    "nav.adminCtrl": "Панель администратора (Admin)",
+    "nav.clientPg": "Страница пользователя",
+    "nav.adminDesc": "Редактируйте каталог товаров, и изменения мгновенно отобразятся для всех пользователей.",
+    "nav.adminTitle": "Панель управления Бозорча",
+
+    // Hero Slide 1 (Updated as requested: featuring young man/boys)
+    "hero.badge1": "Новая мужская коллекция",
+    "hero.title1": "Стильная одежда для мужчин и мальчиков",
+    "hero.subtitle1": "Не упустите скидки до 30% на эксклюзивный мужской стиль и удобную детскую обувь!",
+    "hero.tagline1": "Слияние безупречного стиля и высокого качества.",
+    "hero.btn": "Начать покупки",
+
+    // Hero Slide 2
+    "hero.badge2": "Техно Новости",
+    "hero.title2": "Премиум смартфоны и гаджеты",
+    "hero.subtitle2": "Последние флагманские модели и умные часы по гарантированно доступным ценам.",
+    "hero.tagline2": "Почувствуйте будущее уже сегодня через технологии.",
+
+    // Hero Slide 3
+    "hero.badge3": "Дом и Уют",
+    "hero.title3": "Для Вашего уютного дома",
+    "hero.subtitle3": "Добавьте тепла в свой дом. Качественные кофемашины и современная эргономичная мебель.",
+    "hero.tagline3": "Ощущение уюта в каждом уголке.",
+
+    // Client Home page
+    "home.categoryShop": "Покупки по категориям",
+    "home.viewAll": "Все",
+    "home.recommended": "Рекомендуемые товары",
+    "home.bestSeller": "Хит продаж",
+    "home.showcase": "Новые предложения",
+    "home.featured": "Рекомендовано",
+    "home.sold": "продано",
+    "home.priceLabel": "Цена:",
+    "home.addToCart": "В корзину",
+    "home.addedToCart": "Добавлено",
+
+    // Product Detail
+    "detail.specs": "Характеристики",
+    "detail.rating": "Рейтинг",
+    "detail.category": "Категория",
+    "detail.stock": "В наличии",
+    "detail.inStock": "Доступно к заказу",
+    "detail.outOfStock": "Нет на складе",
+    "detail.description": "Описание",
+    "detail.buyImmediate": "Купить прямо сейчас",
+
+    // Client Settings
+    "settings.profileTitle": "Профиль пользователя",
+    "settings.fullName": "Полное имя",
+    "settings.phoneNumber": "Номер телефона",
+    "settings.shippingAddress": "Адрес доставки",
+    "settings.balance": "Баланс виртуального счета",
+    "settings.save": "Сохранить профиль",
+    "settings.darkMode": "Ночной режим",
+    "settings.selectLanguage": "Выберите язык системы",
+    "settings.devMode": "Настройки разработчика",
+    "settings.adminConsole": "Перейти в панель администратора",
+    "settings.adminDesc": "Специальный раздел, предназначенный исключительно для администраторов сайта.",
+    "settings.savedSuccess": "Данные успешно сохранены!",
+
+    // Catalog page
+    "catalog.title": "Каталог продукции",
+    "catalog.searchPlaceholder": "Поиск товаров...",
+    "catalog.all": "Все категории",
+    "catalog.sort": "Сортировка",
+    "catalog.sortPopular": "По популярности",
+    "catalog.sortPriceAsc": "Сначала дешевые",
+    "catalog.sortPriceDesc": "Сначала дорогие",
+    "catalog.sortRating": "По рейтингу",
+    "catalog.noResults": "Товары не найдены.",
+    "catalog.tryAgain": "Попробуйте использовать другие ключевые слова.",
+
+    // Favorites page
+    "fav.title": "Список избранного",
+    "fav.empty": "Список избранного пока пуст",
+    "fav.emptyDesc": "Добавляйте понравившиеся товары сюда, чтобы не потерять их в будущем.",
+    "fav.backHome": "Вернуться на главную",
+
+    // Cart page
+    "cart.title": "Корзина покупок",
+    "cart.empty": "Ваша корзина пуста",
+    "cart.emptyDesc": "Перейдите в каталог и добавьте интересующие вас товары.",
+    "cart.total": "Общая сумма",
+    "cart.checkout": "Оформить заказ",
+    "cart.orderForm": "Информация о доставке и оплате",
+    "cart.deliveryAddress": "Адрес",
+    "cart.paymentMethod": "Способ оплаты",
+    "cart.cash": "Наличными при получении",
+    "cart.payme": "Службы Payme / Click",
+    "cart.cancel": "Отмена",
+    "cart.confirmOrder": "Подтвердить заказ",
+    "cart.success": "Ваш заказ успешно принят!",
+    "cart.successDesc": "Наши операторы свяжутся с вами в ближайшее время.",
+
+    // Admin Panel
+    "admin.products": "Товары",
+    "admin.orders": "Заказы",
+    "admin.addProduct": "Добавить товар",
+    "admin.editProduct": "Редактировать товар",
+    "admin.prodName": "Название товара",
+    "admin.prodCategory": "Категория",
+    "admin.prodPrice": "Цена (в сумах)",
+    "admin.prodImage": "Ссылка на картинку",
+    "admin.prodDesc": "Описание товара",
+    "admin.prodFeatured": "Рекомендуемый товар",
+    "admin.save": "Сохранить",
+    "admin.delete": "Удалить",
+    "admin.orderId": "Заказ",
+    "admin.total": "Общая сумма",
+    "admin.status": "Статус",
+    "admin.update": "Обновить",
+    "admin.orderPending": "В ожидании",
+    "admin.orderAccepted": "Принят",
+    "admin.orderShipped": "В пути",
+    "admin.orderCompleted": "Завершен"
+  },
+  en: {
+    // Navigation / Tabs
+    "nav.home": "Home",
+    "nav.catalog": "Catalog",
+    "nav.favorites": "Favorites",
+    "nav.cart": "Cart",
+    "nav.settings": "Settings",
+    "nav.systemMode": "System Mode:",
+    "nav.adminCtrl": "Administrative Panel (Admin)",
+    "nav.clientPg": "User Interface",
+    "nav.adminDesc": "Modify the product catalog and it will update for all customers instantly.",
+    "nav.adminTitle": "Bozorcha Administration Panel",
+
+    // Hero Slide 1 (Updated as requested: featuring young man/boys)
+    "hero.badge1": "New Men's Collection",
+    "hero.title1": "Stylish Attire for Men & Boys",
+    "hero.subtitle1": "Do not miss out on up to 30% discount on exclusive menswear and comfortable kids' apparel!",
+    "hero.tagline1": "A perfect combination of premium class and maximum comfort.",
+    "hero.btn": "Start Shopping",
+
+    // Hero Slide 2
+    "hero.badge2": "Techno Pulse",
+    "hero.title2": "Premium Smartphones & Gadgets",
+    "hero.subtitle2": "Top flagship devices and smartwatches at guaranteed favorable pricing.",
+    "hero.tagline2": "Experience the vibrant future today with style.",
+
+    // Hero Slide 3
+    "hero.badge3": "Home Cozy Comforts",
+    "hero.title3": "For Your Beautiful Cozy Home",
+    "hero.subtitle3": "Bring comfort into your household. Elegant coffee machines and ergonomics appliances.",
+    "hero.tagline3": "A feel of genuine warmth in every corner.",
+
+    // Client Home page
+    "home.categoryShop": "Shop by Category",
+    "home.viewAll": "View all",
+    "home.recommended": "Recommended Products",
+    "home.bestSeller": "Top Seller",
+    "home.showcase": "Curated offers",
+    "home.featured": "Featured",
+    "home.sold": "sold",
+    "home.priceLabel": "Price:",
+    "home.addToCart": "Add to Cart",
+    "home.addedToCart": "Added",
+
+    // Product Detail
+    "detail.specs": "Specifications",
+    "detail.rating": "Rating",
+    "detail.category": "Category",
+    "detail.stock": "Stock Status",
+    "detail.inStock": "In Stock",
+    "detail.outOfStock": "Out of Stock",
+    "detail.description": "Description",
+    "detail.buyImmediate": "Buy standard now",
+
+    // Client Settings
+    "settings.profileTitle": "User Profile Page",
+    "settings.fullName": "Full Name",
+    "settings.phoneNumber": "Phone Number",
+    "settings.shippingAddress": "Shipping Address",
+    "settings.balance": "Virtual Account Balance",
+    "settings.save": "Save information",
+    "settings.darkMode": "Night Mode",
+    "settings.selectLanguage": "Select system language",
+    "settings.devMode": "Developer Options",
+    "settings.adminConsole": "Navigate to Admin Dashboard",
+    "settings.adminDesc": "Special system workspace dedicated solely to administrators.",
+    "settings.savedSuccess": "Profile successfully saved!",
+
+    // Catalog page
+    "catalog.title": "Product Catalog",
+    "catalog.searchPlaceholder": "Search products...",
+    "catalog.all": "All Categories",
+    "catalog.sort": "Sorting Options",
+    "catalog.sortPopular": "Most popular",
+    "catalog.sortPriceAsc": "Price: low to high",
+    "catalog.sortPriceDesc": "Price: high to low",
+    "catalog.sortRating": "Customer rating",
+    "catalog.noResults": "No products match your terms.",
+    "catalog.tryAgain": "Please try different keywords.",
+
+    // Favorites page
+    "fav.title": "Your Favorite Items",
+    "fav.empty": "Your favorites list is empty",
+    "fav.emptyDesc": "Add items that you like to this list and find them quickly whenever you want.",
+    "fav.backHome": "Back to Home",
+
+    // Cart page
+    "cart.title": "Shopping Cart",
+    "cart.empty": "Your cart is empty",
+    "cart.emptyDesc": "Browse the active catalog and add some awesome goods here.",
+    "cart.total": "Total Amount",
+    "cart.checkout": "Proceed to Order",
+    "cart.orderForm": "Delivery Details & Form",
+    "cart.deliveryAddress": "Delivery Address",
+    "cart.paymentMethod": "Payment Channel",
+    "cart.cash": "Pay Cash on receipt",
+    "cart.payme": "Payme / Click payment systems",
+    "cart.cancel": "Cancel",
+    "cart.confirmOrder": "Submit Order",
+    "cart.success": "Order submitted successfully!",
+    "cart.successDesc": "Our managers will get in touch with you shortly.",
+
+    // Admin Panel
+    "admin.products": "Products",
+    "admin.orders": "Orders",
+    "admin.addProduct": "Add New Product",
+    "admin.editProduct": "Edit Product details",
+    "admin.prodName": "Product Name",
+    "admin.prodCategory": "Category ID",
+    "admin.prodPrice": "Price (in Soums)",
+    "admin.prodImage": "Image URL address",
+    "admin.prodDesc": "Product Description",
+    "admin.prodFeatured": "Feature on Home banner",
+    "admin.save": "Save Item",
+    "admin.delete": "Delete product",
+    "admin.orderId": "Order Reference",
+    "admin.total": "Total Billing",
+    "admin.status": "Process Status",
+    "admin.update": "Update State",
+    "admin.orderPending": "Pending Dispatch",
+    "admin.orderAccepted": "Accepted",
+    "admin.orderShipped": "In Transit",
+    "admin.orderCompleted": "Completed Successfully"
+  }
+};
